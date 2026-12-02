@@ -1639,4 +1639,13 @@
     "githubUsername": "Hipernit",
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
   }
+  },
+  {
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
+}
 ]
