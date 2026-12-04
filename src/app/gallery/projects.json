@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "CloudedCoder189-research-mentor-finder",
+    "projectName": "Research Mentor Finder",
+    "demoUrl": "https://researchmentorfinder.org",
+    "codeUrl": "https://github.com/CloudedCoder189/research-mentor-finder",
+    "githubUsername": "CloudedCoder189",
+    "imageSrc": "/gallery/screenshots/CloudedCoder189-research-mentor-finder.webp"
+  },
+  {
     "recordId": "robot3-trackcognitastudy",
     "projectName": "Cognita Study",
     "demoUrl": "https://cognitastudy.me",
@@ -1653,7 +1661,6 @@
     "codeUrl": "https://github.com/Hipernit/wildfireready",
     "githubUsername": "Hipernit",
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
-  }
   },
   {
   "recordId": "lyonmathprep-repquest",
